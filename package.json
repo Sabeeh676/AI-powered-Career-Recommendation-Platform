@@ -1,0 +1,13 @@
+{
+  "name": "career-ai-platform-root",
+  "version": "1.0.0",
+  "description": "AI-powered Career Recommendation Platform",
+  "scripts": {
+    "install:frontend": "cd frontend && npm install",
+    "start:frontend": "cd frontend && npm start",
+    "build:frontend": "cd frontend && npm run build"
+  },
+  "keywords": ["career", "ai", "fastapi", "react", "gemini"],
+  "author": "",
+  "license": "MIT"
+}
