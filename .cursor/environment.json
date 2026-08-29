@@ -1,0 +1,16 @@
+{
+  "name": "CareerAI Platform",
+  "install": "./.cursor/install.sh",
+  "start": "./.cursor/start.sh",
+  "terminals": [
+    {
+      "name": "backend",
+      "command": "./backend/venv/bin/python -m uvicorn backend.main:app --host 0.0.0.0 --port 8000 --reload"
+    },
+    {
+      "name": "frontend",
+      "command": "cd frontend && BROWSER=none npm start"
+    }
+  ],
+  "ports": [3000, 8000]
+}
